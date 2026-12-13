@@ -1,0 +1,28 @@
+# The same ideas, quoted where it matters.
+country: "NO"
+"on": [push, pull_request]
+answer: "y"
+feature_label: "off"
+enabled: true
+zip: "01234"
+file_mode: "017"
+start_time: "1:30"
+release_date: "2026-12-13"
+budget: 1000
+handle: "@username"
+nickname: "null"
+homepage: https://example.com:8080/path#section
+greeting: "hello # world"
+countries: ["NO", "SE", "DK"]
+tags:
+  - "yes"
+  - plain-string
+server:
+  host: example.com
+  port: 8080
+backup:
+  host: backup.example.com
+  port: 8081
+notes: |
+  country: NO
+  on: this is literal text inside a block scalar, not keys

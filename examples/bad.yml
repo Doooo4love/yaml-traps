@@ -1,0 +1,18 @@
+# Every value here looks fine. Several of them are lying.
+country: NO
+on: [push, pull_request]
+zip: 01234
+file_mode: 017
+start_time: 1:30
+release_date: 2026-12-13
+ratio: .inf
+budget: 1_000
+password: *hunter2
+handle: @username
+nickname: null
+note: meeting at 3: 30
+name: first
+name: second
+server:
+	host: example.com
+countries: [NO, SE, DK]
