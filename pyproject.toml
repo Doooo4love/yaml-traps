@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yaml-traps"
+version = "0.1.0"
+description = "Flag YAML values that don't mean what they look like"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+
+[project.scripts]
+yaml-traps = "yaml_traps.cli:main"
+
+[tool.setuptools]
+packages = ["yaml_traps"]
