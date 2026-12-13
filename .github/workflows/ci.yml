@@ -1,0 +1,14 @@
+name: CI
+"on": [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests -v
+      - name: Dogfood - scan ourselves
+        # examples/bad.yml is bad on purpose, so it stays out of this
+        run: python -m yaml_traps .github examples/good.yml --fail-on medium
